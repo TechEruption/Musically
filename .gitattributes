@@ -1,0 +1,6 @@
+* text=auto
+*.bat text eol=crlf
+public/_headers text eol=lf
+public/vendor/** -text
+*.wasm binary
+*.task binary

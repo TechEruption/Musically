@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air Strings</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <video id="video" playsinline muted></video>
+  <canvas id="overlay"></canvas>
+  <aside id="panel" aria-label="Live tracking">
+    <header><span>live tracking</span><span data-stats></span></header>
+    <p data-counts></p>
+    <ol data-log></ol>
+  </aside>
+  <nav id="tools">
+    <button id="undo" disabled>Undo <kbd>Z</kbd></button>
+    <button id="clear" disabled>Clear <kbd>C</kbd></button>
+  </nav>
+</main>
+<section id="intro">
+  <h1>Air Strings</h1>
+  <ol>
+    <li><b>Pinch with both hands</b> to pull a string. Longer is lower.</li>
+    <li><b>Let go</b> and it stays in the air.</li>
+    <li><b>Flick a fingertip through it</b> to play. Faster is louder.</li>
+  </ol>
+  <div class="actions">
+    <button id="camera">Start camera</button>
+    <button id="mouse" class="quiet">Play with mouse</button>
+  </div>
+  <p id="message" role="alert"></p>
+  <p class="note">The camera picture stays on this computer.</p>
+</section>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

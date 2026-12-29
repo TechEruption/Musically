@@ -1,0 +1,8 @@
+{
+  "name": "air-strings",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pull glowing strings out of the air with your hands and pluck them.",
+  "scripts": { "start": "node server.js --open", "test": "node --test" }
+}

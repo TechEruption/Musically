@@ -1,0 +1,6 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; connect-src 'self' data: blob:; media-src 'self' blob:; img-src 'self' data: blob:
+  Permissions-Policy: camera=(self), microphone=()
+  X-Content-Type-Options: nosniff
+/vendor/*
+  Cache-Control: public, max-age=604800

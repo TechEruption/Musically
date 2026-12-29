@@ -1,0 +1,4 @@
+# Plain static site: nothing to build. Headers are in public/_headers.
+[build]
+  publish = "public"
+  command = ""
