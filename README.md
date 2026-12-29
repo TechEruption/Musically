@@ -1,14 +1,8 @@
 # Air Strings
 
-Pull glowing strings out of the air with your hands, then flick them to play. Inspired by a reel by @yurii17k.
-
-## Run
-
-Double-click `start.bat`, or run `npm start`. It opens http://localhost:5177 in your browser. Click **Start camera** and allow the camera.
-
-It needs Node.js and a webcam. There is nothing to install, and it works offline.
 
 ## Play
+https://musically-zeta.vercel.app
 
 | Do this | What happens |
 | --- | --- |
